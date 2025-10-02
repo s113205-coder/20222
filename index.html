@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Table Tennis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="score">
+        <span>Player: 0</span> | <span>Opponent: 0</span>
+    </div>
+    <div id="game-over" style="display: none;">
+        <div id="game-over-message"></div>
+        <button id="restart-button">Play Again</button>
+    </div>
+    <canvas id="game-canvas"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
